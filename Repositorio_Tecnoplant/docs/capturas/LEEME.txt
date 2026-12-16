@@ -1,0 +1,2 @@
+Agrega aquí las capturas de pantalla y fotos de evidencia (login, panel, conexión Bluetooth,
+historial, circuito armado, bomba funcionando). Se referencian desde ../Documentacion_Tecnica.md
